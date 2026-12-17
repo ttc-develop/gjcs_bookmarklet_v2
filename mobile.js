@@ -1,5 +1,6 @@
 (function(){
 var h=location.hostname;
+if(h!=='gjcenter.gjcs.or.kr'){location.href='https://gjcenter.gjcs.or.kr/fmcs/1';return;}
 var __gjInitialIslogin=null;
 if(h==='gjcenter.gjcs.or.kr'){try{__gjInitialIslogin=(typeof ISLOGIN!=='undefined')?Boolean(ISLOGIN):null;}catch(e){__gjInitialIslogin=null;}}
 function decodeUtf8B64(b){var bin=atob(b),pct='';for(var i=0;i<bin.length;i++){var c=bin.charCodeAt(i);pct+='%'+(c<16?'0':'')+c.toString(16);}return decodeURIComponent(pct);}
